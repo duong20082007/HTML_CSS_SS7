@@ -1,0 +1,90 @@
+.content {
+}
+.box-parent{
+    margin: 20px 30px 40px 50px;
+    background-color: red;
+    width: 500px;
+    height: 300px;
+    padding: 20px 30px 40px 50px;
+    border-width: 2px;
+    border-color: blue;
+    border-style: dotted;
+    border: 5px solid blue;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.display-inline {
+    background-color: blue;
+    display: inline;
+    width: 20px;
+    height: 30px;
+    margin: 20px 30px;
+}
+.display-block {
+    background-color: brown;
+    display: block;
+    margin: 20px;
+}
+.display-inline-block {
+    background-color: chartreuse;
+    display: inline-block;
+    height: 20px;
+}
+.display-none {
+    background-color: chocolate;
+    display: none;
+}
+.hidden{
+    visibility: hidden;
+    height: 30px;
+}
+.opacity{
+    background-color: red;
+    height: 30px;
+    width: 50px;
+    margin: 50px;
+    opacity: 0.8;
+}
+.alpha{
+    height: 100px;
+    width: 100px;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.parent {
+    height: 400px;
+    width: 600px;
+    background-color: red;
+    position: relative;
+    left: 10px;
+    top: 20px;
+}
+.children {
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    position: absolute;
+    left: 10px;
+    top: 10px;
+}
+.grand-children {
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+}
+.button{
+    position: fixed;
+    right: 20px;
+}
+.header{
+    background-color: red;
+    height: 50px;
+    position: sticky;
+    top: 0;
+    z-index: 100; /* Chp phần tử nổi lên trên */
+}

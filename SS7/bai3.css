@@ -1,0 +1,41 @@
+.card {
+    width: 320px;          
+    border: 1px solid #000; 
+    margin: 50px auto;     
+}
+
+.header {
+    color: #ff6600;     
+    font-weight: bold;   
+    padding: 10px;     
+
+}
+
+.star {
+    color: gold;
+}
+.img {
+    width: 100%;          
+    height: auto;
+    display: block;     
+}
+
+.info {
+    padding: 15px;
+}
+
+.name {
+    margin: 0;
+    font-size: 24px;
+    color: #000;
+}
+
+.job-title {
+    color: #32cd32;       
+    font-weight: bold;
+}
+.desc {
+    color: #555;         
+    font-size: 16px;
+    line-height: 1.4;  
+}

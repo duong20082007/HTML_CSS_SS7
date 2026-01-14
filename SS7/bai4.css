@@ -1,0 +1,22 @@
+.container {
+    text-align: center;      
+    background-color: #f9f9f9; 
+    padding: 20px;
+}
+
+.service {
+    width: 250px;
+    padding: 15px;
+    margin: 10px;
+    border: 1px solid #ccc;
+
+    display: inline-block;   
+    background-color: white; 
+    border-radius: 8px;      
+    vertical-align: top;     /* căn đều */
+}
+
+.title {
+    color: #00bfff; 
+    margin-top: 0px;
+}
